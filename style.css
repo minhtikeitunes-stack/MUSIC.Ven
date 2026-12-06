@@ -1,0 +1,656 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0e1116;
+    color: #f2f4f7;
+}
+
+section {
+    scroll-margin-top: 80px;
+}
+
+/* NAVIGATION BAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background-color: #0e1116;
+    border-bottom: 1px solid #2a313d;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 28px;
+    letter-spacing: 2px;
+    color: #2ee6a6;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #b4bcc9;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: #2ee6a6;
+}
+
+/* HOME SECTION */
+
+.home {
+    min-height: 560px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 10%;
+    background-color: #131820;
+    overflow: hidden;
+}
+
+.home-content {
+    max-width: 600px;
+    animation: slideUp 1s ease;
+}
+
+.small-title {
+    color: #2ee6a6;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.home h1 {
+    font-size: 58px;
+    margin-bottom: 20px;
+    line-height: 1.2;
+    color: white;
+}
+
+.home h1 span,
+.page-heading h1 span {
+    color: #2ee6a6;
+}
+
+.home-content > p:not(.small-title) {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+    color: #b4bcc9;
+}
+
+/* BUTTON */
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 10px;
+    padding: 14px 28px;
+    background-color: #2ee6a6;
+    color: #0e1116;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background-color: white;
+    transform: translateY(-5px);
+}
+
+.btn span {
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn:hover span {
+    transform: translateX(6px);
+}
+
+.btn-light {
+    background-color: #0e1116;
+    color: #2ee6a6;
+}
+
+.btn-light:hover {
+    background-color: white;
+    color: #0e1116;
+}
+
+/* EQUALIZER DECORATION */
+
+.equalizer {
+    display: flex;
+    align-items: flex-end;
+    gap: 14px;
+    height: 240px;
+    margin-right: 60px;
+}
+
+.bar {
+    width: 18px;
+    border-radius: 10px;
+    background-color: #2ee6a6;
+    transform-origin: bottom;
+    animation: bounce 1.2s ease-in-out infinite;
+}
+
+.b2,
+.b5 {
+    background-color: #ff5c7a;
+}
+
+.b1 { height: 90px; animation-delay: 0s; }
+.b2 { height: 170px; animation-delay: 0.2s; }
+.b3 { height: 120px; animation-delay: 0.4s; }
+.b4 { height: 230px; animation-delay: 0.1s; }
+.b5 { height: 150px; animation-delay: 0.5s; }
+.b6 { height: 200px; animation-delay: 0.3s; }
+.b7 { height: 100px; animation-delay: 0.6s; }
+
+/* STATS */
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 90px;
+    padding: 50px 10%;
+    text-align: center;
+    border-bottom: 1px solid #2a313d;
+}
+
+.stat h2 {
+    font-size: 52px;
+    color: #2ee6a6;
+}
+
+.stat p {
+    color: #8b95a5;
+    margin-top: 6px;
+    letter-spacing: 1px;
+}
+
+/* SONG OF THE DAY */
+
+.featured {
+    padding: 70px 10% 20px;
+}
+
+.featured-box {
+    max-width: 800px;
+    margin: auto;
+    padding: 50px;
+    background-color: #2ee6a6;
+    color: #0e1116;
+    border-radius: 18px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.featured-box:hover {
+    transform: translateY(-6px);
+}
+
+.featured-box .small-title {
+    color: #0e1116;
+}
+
+.featured-box h2 {
+    margin-bottom: 15px;
+    font-size: 30px;
+}
+
+.featured-box p:not(.small-title) {
+    line-height: 1.8;
+    margin-bottom: 15px;
+    color: #0e1116;
+}
+
+/* INTRODUCTION SECTION */
+
+.intro {
+    text-align: center;
+    padding: 80px 10%;
+}
+
+.intro h2 {
+    margin-bottom: 18px;
+    font-size: 34px;
+    color: white;
+}
+
+.intro-text {
+    line-height: 1.8;
+    max-width: 650px;
+    margin: auto;
+    color: #b4bcc9;
+}
+
+.intro-columns {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-top: 50px;
+}
+
+.intro-col {
+    width: 270px;
+    padding-top: 20px;
+    border-top: 2px solid #2ee6a6;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.intro-col:hover {
+    border-top-color: #ff5c7a;
+    transform: translateY(-6px);
+}
+
+.number {
+    color: #2ee6a6;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.intro-col h3 {
+    margin: 10px 0;
+    font-size: 22px;
+    color: white;
+}
+
+.intro-col p {
+    line-height: 1.7;
+    color: #8b95a5;
+    font-size: 15px;
+}
+
+/* PAGE HEADING */
+
+.page-heading {
+    text-align: center;
+    padding: 60px 10% 50px;
+}
+
+.page-heading h1 {
+    font-size: 46px;
+    margin-bottom: 15px;
+    color: white;
+}
+
+.page-heading > p:last-child {
+    color: #8b95a5;
+    line-height: 1.7;
+}
+
+.page-heading::after {
+    content: "";
+    display: block;
+    width: 120px;
+    height: 4px;
+    margin: 30px auto 0;
+    border-radius: 4px;
+    background-color: #2ee6a6;
+}
+
+/* MOODS */
+
+.moods-section {
+    padding: 20px 10% 60px;
+}
+
+.mood-list {
+    max-width: 900px;
+    margin: auto;
+}
+
+.mood-row {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 28px 10px;
+    border-bottom: 1px solid #2a313d;
+    text-decoration: none;
+    color: #f2f4f7;
+    transition: 0.3s;
+}
+
+.mood-row:hover {
+    padding-left: 30px;
+    background-color: #181d26;
+    border-bottom-color: #2ee6a6;
+}
+
+.mood-number {
+    color: #2ee6a6;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.mood-name {
+    width: 140px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.mood-desc {
+    flex: 1;
+    color: #8b95a5;
+}
+
+.mood-arrow {
+    font-size: 26px;
+    color: #2ee6a6;
+    transition: 0.3s;
+}
+
+.mood-row:hover .mood-arrow {
+    transform: translateX(10px);
+    color: #ff5c7a;
+}
+
+/* MUSIC GENRES */
+
+.genres {
+    padding: 20px 10% 30px;
+    text-align: center;
+}
+
+.genres h2 {
+    margin-bottom: 25px;
+    font-size: 27px;
+    color: white;
+}
+
+.genre-list {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.genre {
+    padding: 12px 28px;
+    border: 1px solid #2ee6a6;
+    border-radius: 25px;
+    color: #2ee6a6;
+    transition: 0.3s;
+    cursor: default;
+}
+
+.genre:hover {
+    background-color: #2ee6a6;
+    color: #0e1116;
+    transform: translateY(-4px);
+}
+
+/* SONGS SECTION */
+
+.songs-section {
+    padding: 45px 10% 70px;
+}
+
+.section-title {
+    text-align: center;
+    margin: 50px 0 25px;
+    font-size: 30px;
+    color: white;
+}
+
+/* TAYLOR SWIFT TRACKLIST */
+
+.taylor {
+    max-width: 850px;
+    margin: 40px auto 20px;
+    text-align: center;
+}
+
+.taylor .section-title {
+    margin-top: 0;
+    font-size: 38px;
+    color: #ff5c7a;
+}
+
+.taylor-text {
+    color: #b4bcc9;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.track {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 22px 10px;
+    border-bottom: 1px solid #2a313d;
+    text-align: left;
+    transition: 0.3s;
+}
+
+.track:hover {
+    padding-left: 25px;
+    background-color: #181d26;
+    border-bottom-color: #ff5c7a;
+}
+
+.track-number {
+    width: 40px;
+    color: #ff5c7a;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.track-title {
+    flex: 1;
+}
+
+.track-title h3 {
+    font-size: 21px;
+    margin-bottom: 5px;
+    color: white;
+}
+
+.track-title p {
+    color: #8b95a5;
+    font-size: 14px;
+}
+
+/* SONG CARDS */
+
+.song-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.song-card {
+    background-color: #181d26;
+    border: 1px solid #2a313d;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.3s ease;
+}
+
+.song-card:hover {
+    transform: translateY(-8px);
+    border-color: #2ee6a6;
+}
+
+.song-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.song-card:hover img {
+    transform: scale(1.08);
+}
+
+.song-info {
+    padding: 18px;
+    background-color: #181d26;
+    position: relative;
+}
+
+.tag {
+    display: inline-block;
+    padding: 4px 12px;
+    margin-bottom: 10px;
+    background-color: #2ee6a6;
+    color: #0e1116;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.song-info h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+    color: white;
+}
+
+.song-info .artist {
+    color: #b4bcc9;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.song-info .desc {
+    color: #8b95a5;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.listen-btn {
+    display: inline-block;
+    color: #2ee6a6;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.listen-btn:hover {
+    color: #ff5c7a;
+    transform: translateX(4px);
+}
+
+/* ABOUT SECTION */
+
+.about-content {
+    max-width: 950px;
+    margin: auto;
+    padding: 40px 25px 70px;
+}
+
+.about-row {
+    display: flex;
+    gap: 50px;
+    padding: 40px 0;
+    border-bottom: 1px solid #2a313d;
+}
+
+.about-row h2 {
+    width: 260px;
+    flex-shrink: 0;
+    font-size: 26px;
+    color: #2ee6a6;
+}
+
+.about-row p {
+    line-height: 1.9;
+    color: #b4bcc9;
+    margin-bottom: 14px;
+}
+
+.about-row p:last-child {
+    margin-bottom: 0;
+}
+
+.about-row b {
+    color: #2ee6a6;
+}
+
+/* FAQ */
+
+.faq {
+    padding: 20px 5px;
+    border-bottom: 1px solid #2a313d;
+}
+
+.faq summary {
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 17px;
+    color: #f2f4f7;
+}
+
+.faq summary:hover {
+    color: #2ee6a6;
+}
+
+.faq p {
+    margin-top: 14px;
+    line-height: 1.7;
+    color: #8b95a5;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: #090b0f;
+    color: #8b95a5;
+    text-align: center;
+    padding: 24px;
+    font-size: 14px;
+    border-top: 1px solid #2a313d;
+}
+
+/* ANIMATIONS */
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: scaleY(0.4);
+    }
+
+    50% {
+        transform: scaleY(1);
+    }
+}
